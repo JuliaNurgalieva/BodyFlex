@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">BodyFlex</string>
+    <string name="start_button_entry">Вход</string>
+    <string name="start_button_register">Регистрация</string>
+    <string name="button_price">Прайс</string>
+    <string name="button_coaches">Тренеры</string>
+    <string name="button_about_us">О нас</string>
+    <string name="main_button">main_button</string>
+    <string name="button_timetable">Расписание</string>
+    <string name="button_main_screen">Главная</string>
+    <string name="button_cabinet">Кабинет</string>
+    <string name="button_I_am">Я</string>
+    <string name="button_workout">Тренировки</string>
+    <string name="entry">Вход</string>
+    <string name="personal">Персональная запись</string>
+    <string name="group">Групповые занятия</string>
+    <string name="video1">Упражнение для мышц всего тела</string>
+    <string name="video2">Боковая растяжка</string>
+    <string name="video3">Дыхательная гимнастика</string>
+    <string name="arrow">Стрелка</string>
+    <string name="date1">1</string>
+    <string name="date2">2</string>
+    <string name="date3">3</string>
+    <string name="date4">4</string>
+    <string name="date5">5</string>
+    <string name="trainer1">Абрамова Анастасия</string>
+    <string name="trainer2">Бромова Елена</string>
+    <string name="bodyflex">BodyFlex</string>
+    <string name="bodybalance">BodyBalance</string>
+    <string name="whitehall">Белый зал</string>
+    <string name="rosehall">Розовый зал</string>
+    <string name="time40">40 мин</string>
+    <string name="time120">120 мин</string>
+    <string name="time9.00">9.00</string>
+    <string name="time10.00">10.00</string>
+    <string name="time11.00">11.00</string>
+    <string name="time12.00">12.00</string>
+    <string name="todo">TODO</string>
+    <string name="record">Записаться</string>
+    <string name="phone">Введите email</string>
+    <string name="email">Введите номер телефона</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="heading1_news1">Добро пожаловать в студию BodyFlex!</string>
+    <string name="heading2_news1">Начните свой путь к идеальному телу и крепкому здоровью уже сегодня! Мы заботимся о каждом клиенте и хотим, чтобы ваше решение начать тренировки стало ещё приятнее.\n\n🎉 Скидка до 40% на годовые абонементы! 🎉\n\nУспейте воспользоваться нашими уникальными предложениями и получите выгодные условия для тренировок на целый год.\n\nКак получить скидку?</string>
+    <string name="text_news1">1. Приведи друга — получи скидку 10% каждому!\n\n2. Купи абонемент заранее — получи скидку 15%.\n\n3. Станьте нашим постоянным клиентом! Продлеваете абонемент второй год подряд — скидка 20%.\n\n4. Льготные категории: студенты, пенсионеры и многодетные родители — скидка 25%.\n\n5. Акция для семейных клиентов: семейный абонемент (на 2 или более человек) — скидка до 30%.\n\n6. Активность в соцсетях: оставьте отзыв, отметьте нас в Instagram или других соцсетях — получите дополнительные 5% скидки.</string>
+
+
+</resources>

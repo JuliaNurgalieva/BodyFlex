@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainScreen"
+    android:background="@color/rose">
+
+    <ViewFlipper
+        android:id="@+id/main_viewFlipper"
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="UselessParent">
+
+        <RelativeLayout
+            android:id="@id/news_1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/news_1"
+                android:layout_width="match_parent"
+                android:layout_height="500dp"
+                android:contentDescription="@string/main_button"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/news_1" />
+
+            <ImageView
+                android:id="@+id/details_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="273dp"
+                android:layout_marginEnd="33dp"
+                android:layout_marginBottom="44dp"
+                android:contentDescription="@string/main_button"
+                app:srcCompat="@drawable/details"
+                tools:ignore="ImageContrastCheck,ImageContrastCheck" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@id/news_2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/news_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/main_button"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/news_2" />
+
+            <ImageView
+                android:id="@+id/details_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="273dp"
+                android:layout_marginEnd="33dp"
+                android:layout_marginBottom="44dp"
+                android:contentDescription="@string/main_button"
+                app:srcCompat="@drawable/details" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@id/news_3"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/news_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/main_button"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/news_3" />
+
+            <ImageView
+                android:id="@+id/details_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="273dp"
+                android:layout_marginEnd="33dp"
+                android:layout_marginBottom="44dp"
+                android:contentDescription="@string/main_button"
+                app:srcCompat="@drawable/details" />
+        </RelativeLayout>
+    </ViewFlipper>
+
+    <ScrollView
+        android:id="@+id/main_scrollViiew"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="500dp"
+        android:layout_marginBottom="104dp"
+        android:paddingTop="16dp"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_viewFlipper"
+        tools:ignore="ScrollViewCount,SpeakableTextPresentCheck,UselessLeaf">
+      <androidx.constraintlayout.widget.ConstraintLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content">
+          <LinearLayout
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:orientation="vertical"
+              tools:ignore="MissingConstraints">
+              <androidx.constraintlayout.widget.ConstraintLayout
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content">
+
+                  <ImageView
+                      android:id="@+id/main_screen_about_us"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:adjustViewBounds="true"
+                      android:contentDescription="@string/main_button"
+                      android:scaleType="centerCrop"
+                      android:src="@drawable/main_screen_about_us"
+                      app:layout_constraintTop_toTopOf="parent"
+                      tools:ignore="MissingConstraints"
+                      tools:layout_editor_absoluteX="0dp">
+                  </ImageView>
+                  <TextView
+                      android:id="@+id/main_extView_about_us"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:text="@string/button_about_us"
+                      android:padding="15dp"
+                      android:textSize="20sp"
+                      android:textColor="@color/black"
+                      android:fontFamily="@font/roboto_black"/>
+                  <ImageView
+                      android:id="@+id/arrow_about_us"
+                      android:layout_width="23dp"
+                      android:layout_height="22dp"
+                      android:layout_marginTop="16dp"
+                      android:contentDescription="@string/main_button"
+                      android:src="@drawable/black_arrow_r"
+                      app:layout_constraintEnd_toEndOf="parent"
+                      app:layout_constraintHorizontal_bias="0.955"
+                      app:layout_constraintStart_toStartOf="parent"
+                      app:layout_constraintTop_toTopOf="@+id/main_screen_about_us">
+                  </ImageView>
+
+              </androidx.constraintlayout.widget.ConstraintLayout>
+              <androidx.constraintlayout.widget.ConstraintLayout
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:paddingTop="20dp">
+          <ImageView
+              android:id="@+id/main_screen_timetable"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:adjustViewBounds="true"
+              android:contentDescription="@string/main_button"
+              android:scaleType="centerCrop"
+              android:src="@drawable/main_screen_timetable"
+              tools:ignore="MissingConstraints"
+              tools:layout_editor_absoluteX="0dp"
+              tools:layout_editor_absoluteY="119dp">
+          </ImageView>
+                  <ImageView
+                      android:id="@+id/arrow_my_notes"
+                      android:layout_width="23dp"
+                      android:layout_height="56dp"
+                      android:layout_marginTop="16dp"
+                      android:layout_marginEnd="10dp"
+                      android:contentDescription="@string/main_button"
+                      android:src="@drawable/black_arrow_r"
+                      app:layout_constraintEnd_toEndOf="parent"
+                      app:layout_constraintHorizontal_bias="0.955"
+                      app:layout_constraintStart_toStartOf="parent"
+                      app:layout_constraintTop_toTopOf="@+id/main_screen_timetable">
+                  </ImageView>
+                  <ImageView
+                      android:id="@+id/arrow_personal"
+                      android:layout_width="11dp"
+                      android:layout_height="176dp"
+                      android:layout_marginEnd="12dp"
+                      android:contentDescription="@string/main_button"
+                      android:src="@drawable/arrow_white_r"
+                      app:layout_constraintEnd_toEndOf="parent"
+                      app:layout_constraintHorizontal_bias="0.955"
+                      app:layout_constraintStart_toStartOf="parent"
+                      app:layout_constraintTop_toTopOf="@+id/main_screen_timetable">
+                  </ImageView>
+                  <ImageView
+                      android:id="@+id/arrow_group"
+                      android:layout_width="11dp"
+                      android:layout_height="140dp"
+                      android:layout_marginEnd="12dp"
+                      android:contentDescription="@string/main_button"
+                      android:src="@drawable/arrow_white_r"
+                      app:layout_constraintBottom_toBottomOf="parent"
+                      app:layout_constraintEnd_toEndOf="parent"
+                      app:layout_constraintHorizontal_bias="0.955"
+                      app:layout_constraintStart_toStartOf="parent">
+                  </ImageView>
+              </androidx.constraintlayout.widget.ConstraintLayout>
+          </LinearLayout>
+      </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+    <LinearLayout
+        android:id="@+id/linearLayout_buttons"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="50dp"
+        android:orientation="horizontal"
+        android:paddingTop="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="MissingConstraints,MissingPrefix"
+        android:background="@color/rouse1">
+
+        <ImageView
+            android:id="@+id/image_main_screen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/main_button"
+            app:srcCompat="@drawable/main_button_red" />
+
+        <ImageView
+            android:id="@+id/image_workout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/main_button"
+            app:srcCompat="@drawable/workout_button_pink" />
+
+        <ImageView
+            android:id="@+id/image_timetable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/main_button"
+            app:srcCompat="@drawable/timetable_button_pink" />
+
+        <ImageView
+            android:id="@+id/image_cabinet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/main_button"
+            app:srcCompat="@drawable/cabinet_button_pink" />
+
+        <ImageView
+            android:id="@+id/image_I_am"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/main_button"
+            app:srcCompat="@drawable/iam_button_pink" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

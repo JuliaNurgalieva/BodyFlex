@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".News2"
+    android:background="@color/rose">
+    <ImageView
+        android:id="@+id/newsView2"
+        android:layout_width="match_parent"
+        android:layout_height="524dp"
+        android:contentDescription="@string/main_button"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        android:scaleType="fitCenter"
+        app:srcCompat="@drawable/news2"
+        tools:ignore="ImageContrastCheck" />
+    <ImageView
+        android:id="@+id/arrow_back_news2"
+        android:layout_width="21dp"
+        android:layout_height="21dp"
+        android:layout_marginTop="44dp"
+        android:contentDescription="@string/arrow"
+        android:src="@drawable/arrow_black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.066"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints">
+
+    </ImageView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="550dp"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/newsView2">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Заголовок -->
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="16dp"
+                android:text="Добро пожаловать в студию BodyFlex!"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <!-- Основной текст -->
+            <TextView
+                android:id="@+id/tv_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="16dp"
+                android:text="Начните свой путь к идеальному телу и крепкому здоровью уже сегодня! Мы заботимся о каждом клиенте и хотим, чтобы ваше решение начать тренировки стало ещё приятнее.\n\n🎉 Скидка до 40% на годовые абонементы! 🎉\n\nУспейте воспользоваться нашими уникальными предложениями и получите выгодные условия для тренировок на целый год.\n\nКак получить скидку?"
+                android:textSize="16sp" />
+
+            <!-- Список условий -->
+            <TextView
+                android:id="@+id/tv_discount_details"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="16dp"
+                android:text="1. Приведи друга — получи скидку 10% каждому!\n\n2. Купи абонемент заранее — получи скидку 15%.\n\n3. Станьте нашим постоянным клиентом! Продлеваете абонемент второй год подряд — скидка 20%.\n\n4. Льготные категории: студенты, пенсионеры и многодетные родители — скидка 25%.\n\n5. Акция для семейных клиентов: семейный абонемент (на 2 или более человек) — скидка до 30%.\n\n6. Активность в соцсетях: оставьте отзыв, отметьте нас в Instagram или других соцсетях — получите дополнительные 5% скидки."
+                android:textSize="16sp" />
+
+            <!-- Преимущества -->
+            <TextView
+                android:id="@+id/tv_advantages"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="16dp"
+                android:text="Преимущества студии BodyFlex\n- Профессиональные тренеры с индивидуальным подходом.\n- Уютная атмосфера и современное оборудование.\n- Удобное расположение и гибкий график занятий.\n- Бесплатная первая тренировка."
+                android:textSize="16sp" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
